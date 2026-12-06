@@ -49,6 +49,7 @@
 - 주인용 폰 사이트와 따로 간다: 문제를 고친 뒤 공유판도 새로 하려면 위 명령을 한 번 더 돌린다(매일 자동 작업은 안 건드림).
 
 ## 파일
+- `read_highlights.py` — 폰 기록의 형광펜을 문항·연결 NR 노트와 함께 뽑는다(`--done`으로 새 것만). NR 노트 반영 절차는 맥 `~/NR/_build/hl_sync/README.md`.
 - `make_share.py` — 공유용 사이트(share/) 만들기. 위 설명 참고.
 - `page.py` — 앱 페이지 다루기(호스트 껍데기 떼기, 문항 찾기 = hsh(stem), DATA 고쳐 쓰기, RESOLVED·APPVER).
 - `read_records.py` — 동기화 기록(records.enc)을 사이트 열쇠로 열어 오류 신고 목록을 보여 줌.
